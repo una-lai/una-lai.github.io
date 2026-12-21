@@ -1,0 +1,74 @@
+# Una Lai
+
+> A marketer with a builder's mindset. MS in Marketing student specializing in Marketing Analytics at USC Marshall School of Business, graduating December 2027. Open to marketing, growth, strategy, analytics, and product roles, with a focus on AI marketing, growth marketing, and product marketing.
+
+This file summarizes Una's portfolio site (https://una-lai.github.io/) for AI agents and other automated readers.
+
+## About
+
+I build AI-powered workflows, craft product stories, and drive data-informed growth.
+
+If you ask me what great marketing is, my answer is simple:
+- Understand people, not just numbers.
+- Turn insights into meaningful growth.
+- Build smarter solutions through AI.
+
+My experiences in advertising and consumer research have shaped how I approach marketing — combining the creativity of storytelling with the precision of data. Advertising taught me how to communicate a brand's value through storytelling, while consumer research taught me to look beyond the story, using data to understand what people need, what resonates with them, and what drives them to act.
+
+More recently, building AI-powered prototypes has opened up a new perspective on marketing. I've discovered how much I enjoy turning ideas into tangible solutions, validating market demand, and bridging the gap between strategy and execution.
+
+Now, as an MS in Marketing student specializing in Marketing Analytics at USC Marshall, I bring both worlds together while exploring new possibilities through AI. My interests lie in AI marketing, growth marketing, and product marketing — using consumer insights to shape product positioning, experimentation to drive growth, and AI-powered workflows to simplify marketing processes and create more room for strategic and creative thinking.
+
+## Education
+
+- USC Marshall School of Business — MS in Marketing, specializing in Marketing Analytics (STEM), graduating December 2027
+- National Chengchi University (NCCU), Taipei — BBA
+
+## Experience
+
+### Kantar Consulting — Research Intern, Taipei (Feb 2025 – Aug 2025)
+Turned household purchase panel data into shopper insights for leading FMCG manufacturers and retailers in Taiwan.
+- Conducted a two-year quantitative market analysis for a food manufacturer, segmenting buyers by geography and family type and benchmarking competitors on key marketing metrics across regional and national retail channels.
+- Evaluated a global beverage brand's promotional strategy across major retailers, combining multiple datasets to link promotion types and shopper missions to purchase behavior.
+- Synthesized data for 19 quantitative research reports, supporting supervisors in presentations to C-level executives at tier-one FMCG manufacturers and retailers.
+- Skills: Business Analysis, Consumer Insight
+
+### Ogilvy Taiwan — Account Management Intern, Taipei (Sep 2023 – Dec 2024)
+Supported account teams on social content and competitive intelligence for consumer electronics and alcohol brands.
+- Produced 17 monthly competitor analysis reports for an alcohol brand, covering domestic and international market sales trends, competitors' social media strategies, and retail channel audits.
+- Wrote copy for 66 Samsung social media posts across Instagram, Facebook, and YouTube, and tracked each post's performance metrics to inform supervisors' in-depth campaign analyses.
+- Skills: Market Research, Competitive Analysis, Social Media Marketing, Copywriting
+
+## Projects
+
+### Fluo — Go-to-Market Strategy (Oct 2026) · 1st Place Winner
+Translated consumer insights into a go-to-market strategy, built an interactive prototype using Claude, and validated market demand through a live waitlist campaign that generated 127 pre-launch sign-ups, placing 1st out of 8 teams.
+- Skills: GTM Strategy, AI Prototyping, Product Marketing
+- Deck: https://drive.google.com/file/d/1rcraDaOyEwA2n5w7qsmkxILGd0aJle0r/view?usp=drive_link
+- Prototype: https://high-five-usc.netlify.app/
+
+### Archer Aviation + LA28 — Integrated Strategic Marketing Plan (Sep – Dec 2026) · 2nd Place Winner
+Co-developed a research-driven, 360° integrated marketing campaign, translating consumer adoption barriers into brand positioning, experiential activations, and a proposed $8M marketing plan targeting 10,000 prospective rider sign-ups, placing 2nd out of 13 teams.
+- Skills: Integrated Marketing, Brand Positioning, Experiential Marketing
+- Deck: https://drive.google.com/file/d/1pABA3eOhzP9rFoD3skBUNT0tCvOi2kb9/view?usp=sharing
+
+### J.P. Morgan Wealth Management — Client Acquisition Strategy (Nov 2026)
+Co-developed a full-funnel growth strategy for Gen Z investors, translating behavioral insights and competitive benchmarking into product positioning, acquisition incentives, and a 90-day activation and retention roadmap.
+- Skills: Customer Acquisition, Lifecycle Marketing, Competitive Benchmarking
+- Deck: https://drive.google.com/file/d/10gYdIvIcrrqStgka6hNU3Uz8N7TST-pi/view?usp=drive_link
+
+### AI Hackathon — Prototyping (Nov 2026)
+NextStepSC. Co-built and deployed a functional, two-sided AI-powered platform on Replit within 48 hours, translating student pain points into personalized career roadmaps, intelligent alumni matching, and AI-assisted networking workflows.
+- Skills: AI Product Development, UX Design
+- Deck: https://drive.google.com/file/d/1t84h3t5T9JJi6LZK27wYcT4L22BST1Ij/view?usp=drive_link
+
+### AI Tool Adoption & Trust Among Developers — Marketing Analytics (Sep – Dec 2026)
+Applied logistic regression and behavioral segmentation to the 2025 Stack Overflow Developer Survey, identifying 6,870 Cautious Adopters and proposing a guided AI onboarding experiment to improve conversion and retention.
+- Skills: Logistic Regression, Behavioral Segmentation, A/B Testing
+- Deck: https://drive.google.com/file/d/13oDkiqOzlqu8ZhmhRP2-stm7W-0KYSYD/view?usp=drive_link
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/unalai/
+- Email: pingwenl@usc.edu
+- Resume: request it at https://una-lai.github.io/#resume
